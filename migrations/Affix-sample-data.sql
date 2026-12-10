@@ -7,11 +7,11 @@ video: <iframe width="560" height="315" src="https://www.youtube.com/embed/Bv_5Z
 INSERT INTO dbo.Post
 (Id, Title, Content, Summary, Header, Date, ImageId, Moniker,  ImageAltText, IsDraft)
 VALUES ('5c394325-2c56-46cf-062b-08d9d9a3eb92', 'Gist', 'Gist:
-<div class="container"><iframe class="responsive-iframe" frameborder=0 width="100%" height="500" seamless="seamless" srcdoc="<html><body><script src=''https://gist.github.com/georgievlb/0bba4cf8f74b356e313a5935d9dcd7eb.js''></script></body></html>"></iframe></div>', 'lorem ipsum', '1 min read', '2022-01-17T10:28:11.4881288', '5f385f65-5a93-4629-ad12-e7ab6c10fdff', 'gist', 'GitHub Logo', 'false')
+<div class="container"><iframe class="responsive-iframe" frameborder=0 width="100%" height="500" seamless="seamless" srcdoc="<html><body><script src=''https://gist.github.com/lbgeorgiev/0bba4cf8f74b356e313a5935d9dcd7eb.js''></script></body></html>"></iframe></div>', 'lorem ipsum', '1 min read', '2022-01-17T10:28:11.4881288', '5f385f65-5a93-4629-ad12-e7ab6c10fdff', 'gist', 'GitHub Logo', 'false')
 
 INSERT INTO dbo.Post
 (Id, Title, Content, Summary, Header, Date, ImageId, Moniker, ImageAltText, IsDraft)
-VALUES ('16d3ee51-853f-4f11-a752-0272b229730b', 'Iframe', '<iframe width="100%" height="475" src="https://dotnetfiddle.net/Widget/TzSCwO" frameborder="0"></iframe>  end of iframe   iframe2 with gist  <iframe frameborder=0 width="100%" height="475" seamless="seamless" srcdoc=''<html><body><script src="https://gist.github.com/georgievlb/0bba4cf8f74b356e313a5935d9dcd7eb.js"></script></body></html>''></iframe>  end of iframe2', 'lorem ipsum', '1 min read', '2022-01-17T10:28:11.4881288', '5f385f65-5a93-4629-ad12-e7ab6c10fdff', 'iframe', 'DotNet fiddle iframe', 'false')
+VALUES ('16d3ee51-853f-4f11-a752-0272b229730b', 'Iframe', '<iframe width="100%" height="475" src="https://dotnetfiddle.net/Widget/TzSCwO" frameborder="0"></iframe>  end of iframe   iframe2 with gist  <iframe frameborder=0 width="100%" height="475" seamless="seamless" srcdoc=''<html><body><script src="https://gist.github.com/lbgeorgiev/0bba4cf8f74b356e313a5935d9dcd7eb.js"></script></body></html>''></iframe>  end of iframe2', 'lorem ipsum', '1 min read', '2022-01-17T10:28:11.4881288', '5f385f65-5a93-4629-ad12-e7ab6c10fdff', 'iframe', 'DotNet fiddle iframe', 'false')
 
 INSERT INTO dbo.Post
 (Id, Title, Content, Summary, Header, Date, ImageId,  Moniker, ImageAltText, IsDraft)
